@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjana Chickpete - Portfolio. Full-Stack Software Engineer specializing in elegant web solutions and responsive interfaces.">
+  <title>Sanjana Chickpete | Full-Stack Software Engineer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Header & Navigation -->
+  <header class="main-header glass">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-accent">&lt;</span>Sanjana<span class="logo-accent">.C /&gt;</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Timeline</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle visual theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <span class="badge" id="hero-badge">Welcome to my space</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text" id="hero-name">Sanjana Chickpete</span>
+          </h1>
+          <h2 class="hero-subtitle" id="hero-subtitle">Full-Stack Software Engineer</h2>
+          <p class="hero-description" id="hero-bio">
+            Building elegant solutions to complex digital challenges. Focused on creating user-centric digital experiences that blend high performance with stunning visual design.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+          <div class="social-links" id="hero-socials">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="circle-graphic">
+            <div class="inner-orb"></div>
+            <div class="orbiting-dot dot-1"></div>
+            <div class="orbiting-dot dot-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text-container">
+            <h3 class="about-tagline" id="about-tagline">Bridging the gap between design and development</h3>
+            <p class="about-description" id="about-description">
+              <!-- Dynamically populated -->
+            </p>
+            <div class="info-cards">
+              <div class="info-card">
+                <i class="fa-solid fa-code accent-icon"></i>
+                <h4>Clean Code</h4>
+                <p>Maintainable, scalable structures</p>
+              </div>
+              <div class="info-card">
+                <i class="fa-solid fa-bolt accent-icon"></i>
+                <h4>Performance</h4>
+                <p>Fast, optimized experiences</p>
+              </div>
+            </div>
+            <div class="resume-container">
+              <a href="#" id="resume-download-btn" class="btn btn-secondary" target="_blank" download>
+                <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+              </a>
+            </div>
+          </div>
+          <div class="about-visual-container">
+            <div class="visual-card glass">
+              <div class="card-header-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="card-terminal-content">
+                <p class="terminal-line"><span class="t-accent">const</span> developer = {</p>
+                <p class="terminal-line t-indent">name: <span class="t-string">"Sanjana Chickpete"</span>,</p>
+                <p class="terminal-line t-indent">role: <span class="t-string">"Full-Stack Engineer"</span>,</p>
+                <p class="terminal-line t-indent">location: <span class="t-string">"Karnataka, India"</span>,</p>
+                <p class="terminal-line t-indent">passion: <span class="t-string">"Building premium web apps"</span>,</p>
+                <p class="terminal-line t-indent">coffeeLover: <span class="t-keyword">true</span>,</p>
+                <p class="terminal-line t-indent">likesSolvingProblems: <span class="t-keyword">true</span></p>
+                <p class="terminal-line">};</p>
+                <br>
+                <p class="terminal-line"><span class="t-comment">// Open for new opportunities!</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title">My Toolbox</h2>
+        <p class="section-subtitle">Technologies and methodologies I use to bring ideas to life</p>
+        <div class="skills-grid" id="skills-container">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title">Featured Creations</h2>
+        <p class="section-subtitle">A curated selection of things I've built</p>
+        
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="featured">Featured</button>
+          <button class="filter-btn" data-filter="other">Collaborations & Labs</button>
+        </div>
+
+        <div class="projects-grid" id="projects-container">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Education Timeline Section -->
+    <section id="experience" class="timeline-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title">My Journey</h2>
+        <p class="section-subtitle">Education and professional milestones</p>
+        
+        <div class="timeline-wrapper">
+          <div class="timeline-branch">
+            <h3 class="timeline-branch-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h3>
+            <div class="timeline-list" id="experience-list">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+          <div class="timeline-branch">
+            <h3 class="timeline-branch-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+            <div class="timeline-list" id="education-list">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-container">
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">Have a project in mind or want to say hello? Drop a message!</p>
+        
+        <div class="contact-grid">
+          <div class="contact-info-panel">
+            <h3 class="panel-title">Contact Details</h3>
+            <p class="panel-desc">Feel free to reach out through any of these channels. I'll get back to you as soon as possible.</p>
+            
+            <div class="contact-cards">
+              <div class="contact-detail-card glass">
+                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="detail-text">
+                  <span>Email</span>
+                  <a href="mailto:sanjanachickpete@gmail.com" id="contact-email">sanjanachickpete@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-detail-card glass">
+                <div class="detail-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <div class="detail-text">
+                  <span>Location</span>
+                  <span id="contact-location">Devanahalli, Karnataka, India</span>
+                </div>
+              </div>
+              <div class="contact-detail-card glass">
+                <div class="detail-icon"><i class="fa-brands fa-linkedin"></i></div>
+                <div class="detail-text">
+                  <span>LinkedIn</span>
+                  <a href="#" target="_blank" id="contact-linkedin">sanjana-chickpete-447aa4418</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel glass">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Name</label>
+                  <input type="text" id="form-name" required placeholder="Your Name">
+                  <span class="error-msg">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email</label>
+                  <input type="email" id="form-email" required placeholder="name@example.com">
+                  <span class="error-msg">Please enter a valid email address</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" required placeholder="How can I help you?">
+                <span class="error-msg">Please enter a subject</span>
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" required placeholder="Your message details..."></textarea>
+                <span class="error-msg">Please enter a message</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              
+              <!-- Success/Error Message Overlay -->
+              <div class="form-status-overlay" id="form-status">
+                <div class="status-content">
+                  <i class="status-icon fa-solid"></i>
+                  <h4 class="status-title"></h4>
+                  <p class="status-text"></p>
+                  <button type="button" class="btn btn-secondary btn-status-close">Close</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p class="copyright">&copy; <span id="current-year">2026</span> Sanjana Chickpete. Built with passion.</p>
+      <div class="footer-links" id="footer-socials">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Portfolio Logic scripts -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
